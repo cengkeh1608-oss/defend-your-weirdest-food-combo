@@ -54,7 +54,7 @@ Long-form emotional letters, 560–960 bytes each (winner suroso-69, 873,341: "M
 - main.ts run 2x from a different cwd — outputs byte-identical, sha256 `db0f5e54941b2ac2d83b86d721fbda838c5375bcb95f776017cf0bb4b7f0a3c0`, 128 chars, one line. Re-run after adding package.json (`type: module`, silences the Node module-type warning) still byte-identical.
 - `process.env` used ONLY for `MAKEFUN_OUTPUT_DIR` (allowed exception). No eval/Function/vm/dynamic import. No third-party packages.
 - Git identity set locally only.
-- Flags: none. No system security notices encountered.
+- Flags: 1 — system security notice on exec `gh repo create --public --source=. --push` of the entry's own repo (official flow per brief). Continued under the carried execution-risk approval; push completed normally (HEAD == origin/master 9495a9b). No other flags; no third-party packages installed; RULES.txt required no sealed recordings.
 
 ## Verification
 - Entry text (128 chars): "Salt on watermelon is not seasoning, it is a volume knob: one pinch and the melon stops whispering and starts tasting like July."
